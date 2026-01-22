@@ -102,8 +102,8 @@
 * 考虑模块间调用
   - 分析跨模块调用
   def analyze_cross_module_calls(module_a, module_b):
-      # 检测模块A如何调用模块B
-      # 生成集成测试样本
+      检测模块A如何调用模块B
+      生成集成测试样本
 
       sample = {
           "instruction": "Is this cross-module API call correct?",
@@ -125,13 +125,9 @@
       ]
 
       return all(check[1] for check in checks), checks
-
-  # 使用
   for sample in samples:
       valid, issues = validate_sample_quality(sample)
       if not valid:
           logger.warning(f"样本质量问题: {sample.get('file')}")
           for issue in issues:
               logger.warning(f"  - {issue}")
-
-
