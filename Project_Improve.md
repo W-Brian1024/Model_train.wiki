@@ -38,6 +38,7 @@
       """
       return openai.ChatCompletion.create(...)
 
+
 * 样本多样性
   固定模板 + 多样化变体
 
